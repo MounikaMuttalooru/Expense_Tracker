@@ -1,0 +1,11 @@
+{
+  "name": "smart-expense-tracker-frontend",
+  "version": "1.0.0",
+  "description": "A comprehensive expense tracking application built with React frontend, Spring Boot backend, and PostgreSQL database.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
